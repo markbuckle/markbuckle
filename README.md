@@ -5,7 +5,7 @@
 
 <h2>Skills</h2>
 
-<li>Design: Claude Design, Figma, Adobe Creative Suite, Nano Banana</li>
+<li>Design: Figma, Spline, Claude Design, Adobe Creative Suite</li>
 <li>Languages: Javascript, TypeScript, HTML, Handlebars, CSS, Python, Java, Scala, PHP, SQL</li>
 <li>Frameworks: React, Next.js, Office.js</li>
 <li>Databases: PostgreSQL, MongoDB, DynamoDB</li>
