@@ -5,9 +5,9 @@
 
 <h2>Skills</h2>
 
-<li>Design: Figma, Spline, Claude Design, Adobe Creative Suite</li>
 <li>Languages: Javascript, TypeScript, HTML, Handlebars, CSS, Python, Java, Scala, PHP, SQL</li>
-<li>Frameworks: React, Next.js, Office.js</li>
+<li>Frameworks: React, Next.js, tRPC, Office.js</li>
+<li>Design: Figma, Spline, Claude Design, Adobe Creative Suite</li>
 <li>Databases: PostgreSQL, MongoDB, DynamoDB</li>
 <li>Containers: Docker, Colima</li>
 <li>AI integration: Anthropic, Kiro, Gemini, OpenAI, HuggingFace, Mistral</li>
