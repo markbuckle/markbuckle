@@ -1,7 +1,7 @@
 <h1>Mark Buckle's GitHub</h1>
 
 <h2>About Me</h2>
-<p>Engineer by trade, designer by habit</p>
+<p>Obsessed with building fast</p>
 
 <h2>Skills</h2>
 
