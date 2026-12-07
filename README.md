@@ -6,7 +6,7 @@
 <h2>Skills</h2>
 
 <li>Languages: Javascript, TypeScript, HTML, Handlebars, CSS, Python, Java, Scala, PHP, SQL</li>
-<li>Frameworks: React, Next.js, tRPC, Office.js</li>
+<li>Frameworks: React, Next.js, PHP/Laravel</li>
 <li>Design: Figma, Spline, Claude Design, Adobe Creative Suite</li>
 <li>Databases: PostgreSQL, MongoDB, DynamoDB</li>
 <li>Containers: Docker, Colima</li>
